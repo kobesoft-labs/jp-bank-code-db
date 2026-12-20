@@ -1,0 +1,15 @@
+{
+  "name": "jp-bank-code-db",
+  "private": true,
+  "description": "日本の金融機関コード・支店コード（全銀コード）を SQLite3 にして配るツール",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node check.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}
